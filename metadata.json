@@ -1,0 +1,8 @@
+{
+  "name": "Vice Palm: Leonida 86",
+  "description": "Open-world 3D WebGL sunset coastal action game inspired by GTA 6 with animated character controls, virtual joystick, sprint, jump, and melee combat.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

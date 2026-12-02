@@ -1,0 +1,110 @@
+@import "tailwindcss";
+
+@layer base {
+  html,
+  body,
+  #root {
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background-color: #160c24;
+    color: #fdf6ec;
+    font-family: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+    user-select: none;
+    -webkit-user-select: none;
+    touch-action: none;
+  }
+}
+
+.font-display {
+  font-family: "Bebas Neue", Impact, sans-serif;
+  letter-spacing: 0.06em;
+}
+
+.font-mono-num {
+  font-family: "JetBrains Mono", ui-monospace, monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+.hud-stroke {
+  paint-order: stroke fill;
+  -webkit-text-stroke: 3px rgba(15, 8, 28, 0.9);
+  text-shadow: 0 3px 10px rgba(10, 4, 22, 0.85);
+}
+
+.hud-stroke-sm {
+  paint-order: stroke fill;
+  -webkit-text-stroke: 2px rgba(15, 8, 28, 0.85);
+  text-shadow: 0 2px 6px rgba(10, 4, 22, 0.8);
+}
+
+@keyframes wanted-star-unlock {
+  0% {
+    transform: scale(0.45) rotate(-26deg);
+  }
+  38% {
+    transform: scale(1.7) rotate(12deg);
+  }
+  68% {
+    transform: scale(0.9) rotate(-6deg);
+  }
+  100% {
+    transform: scale(1) rotate(0deg);
+  }
+}
+
+@keyframes wanted-ring-burst {
+  0% {
+    transform: scale(0.5);
+    opacity: 0.95;
+  }
+  100% {
+    transform: scale(2.25);
+    opacity: 0;
+  }
+}
+
+@keyframes wanted-siren-flash {
+  0%, 100% {
+    color: #fbbf24;
+    transform: scale(1);
+  }
+  25% {
+    color: #ef4444;
+    transform: scale(1.12);
+  }
+  75% {
+    color: #38bdf8;
+    transform: scale(1.12);
+  }
+}
+
+@keyframes wanted-heat-bump {
+  0% {
+    transform: scale(1);
+  }
+  40% {
+    transform: scale(1.16);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+.animate-star-unlock {
+  animation: wanted-star-unlock 0.62s cubic-bezier(0.22, 1.28, 0.36, 1) forwards;
+}
+
+.animate-ring-burst {
+  animation: wanted-ring-burst 0.65s ease-out forwards;
+}
+
+.animate-siren-flash {
+  animation: wanted-siren-flash 0.34s ease-in-out 4;
+}
+
+.animate-heat-bump {
+  animation: wanted-heat-bump 0.35s ease-out;
+}
